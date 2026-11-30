@@ -20108,5 +20108,61 @@
       "earliestPublicDisclosure": "2026-11-15",
       "lastModification": "2026-11-09"
     }
+  },
+  {
+    "recordId": "01a21044-01fc-734f-8e97-252dfa9925a5",
+    "applicant": "1412 Labs, LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "PIT Custody Stamp",
+        "O": "1412 Labs, LLC",
+        "C": "US"
+      },
+      "minVersion": "0.1.0",
+      "infoURL": "https://pitverify.com",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Apple_AppAttest",
+          "Microsoft_AzureAttestation"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/heic"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-11-30",
+      "earliestPublicDisclosure": "2026-11-24",
+      "lastModification": "2026-11-30"
+    }
   }
 ]
