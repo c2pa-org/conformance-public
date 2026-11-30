@@ -19954,5 +19954,57 @@
       "earliestPublicDisclosure": "2027-01-01",
       "lastModification": "2026-11-23"
     }
+  },
+  {
+    "recordId": "01a20a26-0ab9-7a11-90ba-278d9b5843f7",
+    "applicant": "Certifiel SAS",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Certifiel",
+        "O": "Certifiel SAS",
+        "C": "CO"
+      },
+      "minVersion": "1.0.1",
+      "infoURL": "https://certifiel.co",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Android_KeyAttestation",
+          "Google_PlayIntegrity",
+          "Apple_AppAttest"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-23",
+      "conformance": "2026-11-30",
+      "earliestPublicDisclosure": "2026-11-23",
+      "lastModification": "2026-11-30"
+    }
   }
 ]
