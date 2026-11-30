@@ -20006,5 +20006,60 @@
       "earliestPublicDisclosure": "2026-11-23",
       "lastModification": "2026-11-30"
     }
+  },
+  {
+    "recordId": "01a1d106-06a4-760f-bed4-6f0d9edf08ad",
+    "applicant": "Cibotti, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Cibotti",
+        "O": "Cibotti, Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://cibotti.app/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-12",
+      "conformance": "2026-11-30",
+      "earliestPublicDisclosure": "2026-11-19",
+      "lastModification": "2026-11-30"
+    }
   }
 ]
