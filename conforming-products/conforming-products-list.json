@@ -20164,5 +20164,56 @@
       "earliestPublicDisclosure": "2026-11-24",
       "lastModification": "2026-11-30"
     }
+  },
+  {
+    "recordId": "01a1db40-3dfa-7436-8d1d-70b3c57862e0",
+    "applicant": "IMMCA GmbH",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "On Record Camera",
+        "O": "IMMCA GmbH",
+        "C": "DE"
+      },
+      "minVersion": "",
+      "infoURL": "https://onrecordcamera.com/",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Apple_AppAttest",
+          "GoogleCloud_CloudHSMKeyAttestation"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/quicktime"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-14",
+      "conformance": "2026-11-30",
+      "earliestPublicDisclosure": "2026-11-14",
+      "lastModification": "2026-11-30"
+    }
   }
 ]
