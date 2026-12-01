@@ -20215,5 +20215,51 @@
       "earliestPublicDisclosure": "2026-11-14",
       "lastModification": "2026-11-30"
     }
+  },
+  {
+    "recordId": "01a1d5e5-6278-78e6-ab19-cc597a801987",
+    "applicant": "Ertekin, Halil",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "GlowNiq Marketing Pipeline",
+        "O": "Ertekin, Halil",
+        "C": "BE"
+      },
+      "minVersion": "c2patool 0.27.22",
+      "infoURL": "https://glowniq.be",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-13",
+      "conformance": "2026-11-20",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-11-20"
+    }
   }
 ]
