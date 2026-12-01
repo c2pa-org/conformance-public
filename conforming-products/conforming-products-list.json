@@ -20261,5 +20261,57 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-11-20"
     }
+  },
+  {
+    "recordId": "01a17a23-4112-7d6d-8dc2-e60dd4ed77e8",
+    "applicant": "Ertekin, Halil",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Kinderverhaal AI Story Generator",
+        "O": "Ertekin, Halil",
+        "C": "BE"
+      },
+      "minVersion": "1",
+      "infoURL": "https://kinderverhaal.be",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-26",
+      "conformance": "2026-11-17",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-11-17"
+    }
   }
 ]
