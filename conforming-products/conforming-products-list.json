@@ -20388,5 +20388,48 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-11-17"
     }
+  },
+  {
+    "recordId": "01a13941-ce49-7243-9810-93315eb23b78",
+    "applicant": "Klarum Technologies AB",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "Klarum",
+        "O": "Klarum Technologies AB",
+        "C": "SE"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://klarum.com"
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "documents": [
+          "application/pdf",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-14",
+      "conformance": "2026-11-04",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-11-04"
+    }
   }
 ]
