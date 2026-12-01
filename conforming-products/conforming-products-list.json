@@ -20431,5 +20431,66 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-11-04"
     }
+  },
+  {
+    "recordId": "01a13a70-aa20-7c20-a5a7-38a55d32b993",
+    "applicant": "Klarum Technologies AB",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Klarum",
+        "O": "Klarum Technologies AB",
+        "C": "SE"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://klarum.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png"
+        ],
+        "documents": [
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "documents": [
+          "application/pdf",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-14",
+      "conformance": "2026-10-27",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-10-27"
+    }
   }
 ]
