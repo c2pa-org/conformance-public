@@ -20492,5 +20492,51 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-10-27"
     }
+  },
+  {
+    "recordId": "01a05c7e-72be-75d4-8704-edea4fd8bba5",
+    "applicant": "Adspire Deutschland GmbH",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "AI Ad Studio",
+        "O": "Adspire Deutschland GmbH",
+        "C": "DE"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://theaiad.studio",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-09-01",
+      "conformance": "2026-09-04",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-09-04"
+    }
   }
 ]
