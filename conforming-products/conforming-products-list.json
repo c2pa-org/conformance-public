@@ -20647,5 +20647,88 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-11-17"
     }
+  },
+  {
+    "recordId": "01a0e988-c01e-787f-a32a-72ccc9f512c4",
+    "applicant": "Atlassian Pty Ltd",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Atlassian",
+        "O": "Atlassian Pty Ltd",
+        "C": "AU"
+      },
+      "minVersion": "",
+      "infoURL": "https://www.atlassian.com/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/gif",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/wav",
+          "audio/mpeg",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/gif",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/wav",
+          "audio/mpeg",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-09-28",
+      "conformance": "2026-11-17",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-11-17"
+    }
   }
 ]
