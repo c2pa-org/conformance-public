@@ -20599,5 +20599,53 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-11-02"
     }
+  },
+  {
+    "recordId": "01a17a13-439a-7a67-b4c2-4bf279e9730d",
+    "applicant": "Ertekin, Halil",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "MamaPapa AI Story Generator",
+        "O": "Ertekin, Halil",
+        "C": "BE"
+      },
+      "minVersion": "1",
+      "infoURL": "https://mamapapa.be",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-26",
+      "conformance": "2026-11-17",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-11-17"
+    }
   }
 ]
