@@ -20538,5 +20538,66 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-09-04"
     }
+  },
+  {
+    "recordId": "01a16e1c-39c3-7699-a138-eb04435c99dc",
+    "applicant": "Gigaflux Studio (Sofiane Ben Ihaddadene)",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "GigaMotion",
+        "O": "Gigaflux Studio (Sofiane Ben Ihaddadene)",
+        "C": "FR"
+      },
+      "minVersion": "0.1.0",
+      "infoURL": "https://gigamotion.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-24",
+      "conformance": "2026-11-02",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-11-02"
+    }
   }
 ]
