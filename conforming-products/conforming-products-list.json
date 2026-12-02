@@ -20797,5 +20797,62 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-11-23"
     }
+  },
+  {
+    "recordId": "01a1f484-3c7c-76d4-8612-4595d970ca6c",
+    "applicant": "XTM International Limited",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "XTM-VCC",
+        "O": "XTM International Limited",
+        "C": "UK"
+      },
+      "minVersion": "",
+      "infoURL": "https://xtm.ai/video-creation-cloud",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/wav"
+        ],
+        "documents": [
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-19",
+      "conformance": "2026-12-01",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-12-01"
+    }
   }
 ]
