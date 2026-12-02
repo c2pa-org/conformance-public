@@ -20957,5 +20957,76 @@
       "earliestPublicDisclosure": "2026-11-01",
       "lastModification": "2026-12-02"
     }
+  },
+  {
+    "recordId": "01a211a7-362a-7ca5-bef3-0ac2394be829",
+    "applicant": "Smulp AB",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Crust for Windows",
+        "O": "Smulp AB",
+        "C": "SE"
+      },
+      "minVersion": "0.9.20",
+      "infoURL": "https://crustsystem.com/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-12-02",
+      "earliestPublicDisclosure": "2026-09-17",
+      "lastModification": "2026-12-02"
+    }
   }
 ]
