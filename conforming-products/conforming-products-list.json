@@ -20921,5 +20921,41 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-11-30"
     }
+  },
+  {
+    "recordId": "01a1106d-cc65-7e45-a85d-6e535f2e8aa4",
+    "applicant": "Cube-Tec International GmbH",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "CubePlayer",
+        "O": "Cube-Tec International GmbH",
+        "C": "DE"
+      },
+      "minVersion": "2.0.0",
+      "infoURL": "https://cube-tec.com/en/solutions/film/quadriga-film-qc-view"
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "validate": {
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-06",
+      "conformance": "2026-12-02",
+      "earliestPublicDisclosure": "2026-11-01",
+      "lastModification": "2026-12-02"
+    }
   }
 ]
