@@ -20854,5 +20854,72 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-01"
     }
+  },
+  {
+    "recordId": "01a1d74c-c7a6-7f15-b8c6-ad06678d7465",
+    "applicant": "Lumen5 Technologies Ltd.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Lumen5",
+        "O": "Lumen5 Technologies Ltd.",
+        "C": "CA"
+      },
+      "minVersion": "",
+      "infoURL": "https://lumen5.com",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "GoogleCloud_CloudHSMKeyAttestation"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png",
+          "image/gif"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/wav"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/png",
+          "image/gif"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/wav"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-13",
+      "conformance": "2026-11-30",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-11-30"
+    }
   }
 ]
