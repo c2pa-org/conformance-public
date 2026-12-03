@@ -21097,5 +21097,75 @@
       "earliestPublicDisclosure": "2026-11-25",
       "lastModification": "2026-12-02"
     }
+  },
+  {
+    "recordId": "01a1d690-6174-7747-b9df-ed5e04543cb9",
+    "applicant": "inidin OÜ",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "i3 Academy",
+        "O": "inidin OU",
+        "C": "EE"
+      },
+      "minVersion": "",
+      "infoURL": "https://academy.i3-innovation.com/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-13",
+      "conformance": "2026-12-03",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-12-03"
+    }
   }
 ]
