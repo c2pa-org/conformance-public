@@ -21219,5 +21219,75 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-03"
     }
+  },
+  {
+    "recordId": "01a13508-16c3-7317-9b92-cccd109d403f",
+    "applicant": "Depositphotos Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Depositphotos-Vistacreate C2PA Signing Service",
+        "O": "Depositphotos Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/gif",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/gif",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-13",
+      "conformance": "2026-12-03",
+      "earliestPublicDisclosure": "2026-10-15",
+      "lastModification": "2026-12-03"
+    }
   }
 ]
