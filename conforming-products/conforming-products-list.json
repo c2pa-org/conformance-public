@@ -21289,5 +21289,62 @@
       "earliestPublicDisclosure": "2026-10-15",
       "lastModification": "2026-12-03"
     }
+  },
+  {
+    "recordId": "01a1ad7c-63ed-7cbc-92d2-095742b84157",
+    "applicant": "Moises Systems, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Moises",
+        "O": "Moises Systems, Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://moises.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-05",
+      "conformance": "2026-12-03",
+      "earliestPublicDisclosure": "2026-11-01",
+      "lastModification": "2026-12-03"
+    }
   }
 ]
