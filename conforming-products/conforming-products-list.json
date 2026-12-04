@@ -21395,5 +21395,78 @@
       "earliestPublicDisclosure": "2026-11-04",
       "lastModification": "2026-12-04"
     }
+  },
+  {
+    "recordId": "01a1e550-3e76-709b-bb41-8ebda00db0c4",
+    "applicant": "Magnific AI, S.L.U.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Magnific AI Suite",
+        "O": "Magnific AI, S.L.U.",
+        "C": "ES"
+      },
+      "minVersion": "1",
+      "infoURL": "https://www.magnific.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav",
+          "audio/flac"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-16",
+      "conformance": "2026-12-04",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-12-04"
+    }
   }
 ]
