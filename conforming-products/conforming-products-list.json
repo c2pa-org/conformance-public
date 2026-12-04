@@ -21346,5 +21346,54 @@
       "earliestPublicDisclosure": "2026-11-01",
       "lastModification": "2026-12-03"
     }
+  },
+  {
+    "recordId": "01a1a6e5-d59c-7084-a36a-185ec086e2eb",
+    "applicant": "A21 Reports EOOD",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "A21 Social",
+        "O": "A21 Reports EOOD",
+        "C": "BG"
+      },
+      "minVersion": "1",
+      "infoURL": "https://a21social.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-04",
+      "conformance": "2026-12-04",
+      "earliestPublicDisclosure": "2026-11-04",
+      "lastModification": "2026-12-04"
+    }
   }
 ]
