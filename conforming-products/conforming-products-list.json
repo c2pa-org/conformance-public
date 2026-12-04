@@ -21468,5 +21468,73 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-04"
     }
+  },
+  {
+    "recordId": "01a2120f-2dc0-7348-9edf-4a6901249fd0",
+    "applicant": "Runware Ltd",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Runware",
+        "O": "Runware Ltd",
+        "C": "GB",
+        "OU": "Engineering"
+      },
+      "minVersion": "0.1.0",
+      "infoURL": "https://www.runware.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp",
+          "image/svg+xml"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/svg+xml"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-12-04",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-12-04"
+    }
   }
 ]
