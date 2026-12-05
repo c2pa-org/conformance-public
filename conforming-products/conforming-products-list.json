@@ -21536,5 +21536,71 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-04"
     }
+  },
+  {
+    "recordId": "01a0e814-75f0-7732-8fd2-0efab3d83d4a",
+    "applicant": "Arcisphere Technology Group INC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Markertag",
+        "O": "Arcisphere Technology Group INC",
+        "C": "US"
+      },
+      "minVersion": "0.05",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-09-28",
+      "conformance": "2026-12-04",
+      "earliestPublicDisclosure": "2026-10-30",
+      "lastModification": "2026-12-04"
+    }
   }
 ]
