@@ -21602,5 +21602,58 @@
       "earliestPublicDisclosure": "2026-10-30",
       "lastModification": "2026-12-04"
     }
+  },
+  {
+    "recordId": "01a1d76a-a14d-721c-959f-8143259f7d9a",
+    "applicant": "Google LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Google Flow Music",
+        "O": "Google LLC",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://flowmusic.app",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "audio": [
+          "audio/mp4",
+          "audio/wav",
+          "audio/mpeg"
+        ]
+      },
+      "validate": {
+        "audio": [
+          "audio/wav"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-14",
+      "conformance": "2026-12-06",
+      "earliestPublicDisclosure": "2026-11-13",
+      "lastModification": "2026-12-06"
+    }
   }
 ]
