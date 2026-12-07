@@ -21655,5 +21655,64 @@
       "earliestPublicDisclosure": "2026-11-13",
       "lastModification": "2026-12-06"
     }
+  },
+  {
+    "recordId": "01a1c4fa-3dbd-70ac-be08-71ba0e9e3ec5",
+    "applicant": "Randstad B.V.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "AssetGen",
+        "O": "Randstad B.V",
+        "C": "NL"
+      },
+      "minVersion": "",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "GoogleCloud_CloudHSMKeyAttestation"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/png",
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-10",
+      "conformance": "2026-12-05",
+      "earliestPublicDisclosure": "2026-11-10",
+      "lastModification": "2026-12-05"
+    }
   }
 ]
