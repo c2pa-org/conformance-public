@@ -21763,5 +21763,64 @@
       "earliestPublicDisclosure": "2026-08-08",
       "lastModification": "2026-12-08"
     }
+  },
+  {
+    "recordId": "01a21232-8d40-724e-8971-864afc53fc42",
+    "applicant": "Griffonix Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Ariadne Mark Exporter",
+        "O": "Griffonix Inc.",
+        "C": "US"
+      },
+      "minVersion": "0.7.3b2",
+      "infoURL": "https://ariadnemark.xyz/docs/deployment-kit/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-12-08",
+      "earliestPublicDisclosure": "2026-11-25",
+      "lastModification": "2026-12-08"
+    }
   }
 ]
