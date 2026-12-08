@@ -21714,5 +21714,54 @@
       "earliestPublicDisclosure": "2026-11-10",
       "lastModification": "2026-12-05"
     }
+  },
+  {
+    "recordId": "019ffa34-6b98-71a2-929f-13b415585c2b",
+    "applicant": "Creativeforce.io, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Creative Force C2PA Claim Signer AL1",
+        "O": "Creativeforce.io, Inc.",
+        "C": "US"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://creativeforce.io",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-08-13",
+      "conformance": "2026-12-08",
+      "earliestPublicDisclosure": "2026-08-08",
+      "lastModification": "2026-12-08"
+    }
   }
 ]
