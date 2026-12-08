@@ -21873,5 +21873,52 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-08"
     }
+  },
+  {
+    "recordId": "01a2174b-c474-7d65-8ad0-4680025cb02a",
+    "applicant": "NO LIGHT / NO DARK s.r.o.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "PROXIES",
+        "O": "NO LIGHT / NO DARK s.r.o.",
+        "C": "CZ"
+      },
+      "minVersion": "1",
+      "infoURL": "https://proxies.agency",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-26",
+      "conformance": "2026-12-08",
+      "earliestPublicDisclosure": "2026-11-26",
+      "lastModification": "2026-12-08"
+    }
   }
 ]
