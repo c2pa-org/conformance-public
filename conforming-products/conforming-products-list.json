@@ -21920,5 +21920,96 @@
       "earliestPublicDisclosure": "2026-11-26",
       "lastModification": "2026-12-08"
     }
+  },
+  {
+    "recordId": "01a1cc04-2499-73d5-83bb-58ebf6b645a2",
+    "applicant": "Castlabs GmbH",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "ORIproof C2PA Signer",
+        "O": "Castlabs GmbH",
+        "C": "DE"
+      },
+      "minVersion": "1.0.11",
+      "infoURL": "https://castlabs.com/security/oriproof/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/x-adobe-dng",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime",
+          "video/x-bmff-based"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/x-adobe-dng",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime",
+          "video/x-bmff-based"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-11",
+      "conformance": "2026-12-09",
+      "earliestPublicDisclosure": "2026-11-16",
+      "lastModification": "2026-12-09"
+    }
   }
 ]
