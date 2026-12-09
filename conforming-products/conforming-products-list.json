@@ -22011,5 +22011,43 @@
       "earliestPublicDisclosure": "2026-11-16",
       "lastModification": "2026-12-09"
     }
+  },
+  {
+    "recordId": "01a235c7-da11-731e-a5ae-96d4f9c223b1",
+    "applicant": "Brady Ridgway EI Trading as ObraVera",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "ObraVera",
+        "O": "Brady Ridgway EI Trading as ObraVera",
+        "C": "FR"
+      },
+      "minVersion": "0.10.0",
+      "infoURL": "https://obravera.com"
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "validate": {
+        "audio": [
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-02",
+      "conformance": "2026-12-09",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-12-09"
+    }
   }
 ]
