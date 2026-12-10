@@ -22049,5 +22049,63 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-09"
     }
+  },
+  {
+    "recordId": "01a25d1a-17f1-70f2-9b5c-5e8696abf26e",
+    "applicant": "Google LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Google Shopping Media Processing Services",
+        "O": "Google LLC",
+        "C": "US",
+        "OU": "Google System 49494"
+      },
+      "minVersion": "",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-09",
+      "conformance": "2026-12-10",
+      "earliestPublicDisclosure": "2026-12-09",
+      "lastModification": "2026-12-10"
+    }
   }
 ]
