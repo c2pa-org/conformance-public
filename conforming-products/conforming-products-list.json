@@ -22107,5 +22107,66 @@
       "earliestPublicDisclosure": "2026-12-09",
       "lastModification": "2026-12-10"
     }
+  },
+  {
+    "recordId": "01a260fa-9dfe-7e9a-ab65-405326dd69ad",
+    "applicant": "Google LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Google Media Processing Services",
+        "O": "Google LLC",
+        "C": "US",
+        "OU": "Google System 02142"
+      },
+      "minVersion": "",
+      "infoURL": "https://cloud.google.com/cdn",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp",
+          "image/avif"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/x-adobe-dng",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-10",
+      "conformance": "2026-12-11",
+      "earliestPublicDisclosure": "2026-12-10",
+      "lastModification": "2026-12-11"
+    }
   }
 ]
