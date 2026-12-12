@@ -22243,5 +22243,52 @@
       "earliestPublicDisclosure": "2026-12-11",
       "lastModification": "2026-12-11"
     }
+  },
+  {
+    "recordId": "01a246eb-4952-75d5-8c16-8c5a44a7e02d",
+    "applicant": "CopyRise Inc.",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "CopyRise",
+        "O": "CopyRise Inc.",
+        "C": "US",
+        "OU": "CopyRise"
+      },
+      "minVersion": "1",
+      "infoURL": "https://www.copyrise.ai"
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-06",
+      "conformance": "2026-12-10",
+      "earliestPublicDisclosure": "2026-12-11",
+      "lastModification": "2026-12-11"
+    }
   }
 ]
