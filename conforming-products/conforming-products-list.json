@@ -22290,5 +22290,70 @@
       "earliestPublicDisclosure": "2026-12-11",
       "lastModification": "2026-12-11"
     }
+  },
+  {
+    "recordId": "01a21874-58dc-7635-91d0-b907075b95a4",
+    "applicant": "Nostromo Labs SL",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Provenance",
+        "O": "Nostromo Labs S.L.",
+        "C": "ES"
+      },
+      "minVersion": "0.1.1",
+      "infoURL": "https://markyourprovenance.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-26",
+      "conformance": "2026-12-09",
+      "earliestPublicDisclosure": "2026-11-15",
+      "lastModification": "2026-12-09"
+    }
   }
 ]
