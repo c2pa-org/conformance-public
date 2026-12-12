@@ -22168,5 +22168,80 @@
       "earliestPublicDisclosure": "2026-12-10",
       "lastModification": "2026-12-11"
     }
+  },
+  {
+    "recordId": "01a24674-0a97-7b6b-9d28-e2f4f258d878",
+    "applicant": "CopyRise Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "CopyRise",
+        "O": "CopyRise Inc.",
+        "C": "US",
+        "OU": "CopyRise"
+      },
+      "minVersion": "1",
+      "infoURL": "https://copyrise.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/wav",
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-05",
+      "conformance": "2026-12-11",
+      "earliestPublicDisclosure": "2026-12-11",
+      "lastModification": "2026-12-11"
+    }
   }
 ]
