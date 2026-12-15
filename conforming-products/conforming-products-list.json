@@ -22541,5 +22541,43 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-14"
     }
+  },
+  {
+    "recordId": "01a25211-c4b1-766c-8289-7ffb190f4b89",
+    "applicant": "Digitum Consulting",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "DIGITUM Enqueteur",
+        "O": "Digitum Consulting",
+        "C": "CA"
+      },
+      "minVersion": "2026.12.07",
+      "infoURL": "https://enqueteur.digitumconsulting.com/en"
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-07",
+      "conformance": "2026-12-15",
+      "earliestPublicDisclosure": "2026-12-07",
+      "lastModification": "2026-12-15"
+    }
   }
 ]
