@@ -21398,12 +21398,12 @@
   },
   {
     "recordId": "01a1e550-3e76-709b-bb41-8ebda00db0c4",
-    "applicant": "Magnific AI, S.L.U.",
+    "applicant": "MAGNIFIC AI SL",
     "product": {
       "productType": "generatorProduct",
       "DN": {
         "CN": "Magnific AI Suite",
-        "O": "Magnific AI, S.L.U.",
+        "O": "MAGNIFIC AI SL",
         "C": "ES"
       },
       "minVersion": "1",
@@ -22577,7 +22577,7 @@
       "creation": "2026-12-07",
       "conformance": "2026-12-15",
       "earliestPublicDisclosure": "2026-12-07",
-      "lastModification": "2026-12-15"
+      "lastModification": "2026-12-16"
     }
   },
   {
