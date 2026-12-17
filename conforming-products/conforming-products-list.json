@@ -22656,5 +22656,55 @@
       "earliestPublicDisclosure": "2026-10-08",
       "lastModification": "2026-12-08"
     }
+  },
+  {
+    "recordId": "01a26005-6a2c-7f04-ae42-6eb28508bfa3",
+    "applicant": "TechThanks LLC",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "Musubi Validator",
+        "O": "TechThanks LLC",
+        "C": "JP"
+      },
+      "minVersion": "0.2.2",
+      "infoURL": "https://musubi.techthanks.co.jp/"
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-10",
+      "conformance": "2026-12-16",
+      "earliestPublicDisclosure": "2026-12-10",
+      "lastModification": "2026-12-16"
+    }
   }
 ]
