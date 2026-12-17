@@ -23036,5 +23036,48 @@
       "earliestPublicDisclosure": "2026-12-04",
       "lastModification": "2026-12-16"
     }
+  },
+  {
+    "recordId": "01a27679-2126-7625-a097-31b11617f3e9",
+    "applicant": "Utopia Dreams VFX, S.L.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Utopia Dreams Platform",
+        "O": "Utopia Dreams VFX, S.L.",
+        "C": "ES"
+      },
+      "minVersion": "1",
+      "infoURL": "https://app.utopiadreams-vfx.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-15",
+      "conformance": "2026-12-17",
+      "earliestPublicDisclosure": "2026-12-14",
+      "lastModification": "2026-12-17"
+    }
   }
 ]
