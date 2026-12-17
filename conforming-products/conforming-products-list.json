@@ -22772,5 +22772,58 @@
       "earliestPublicDisclosure": "2026-12-07",
       "lastModification": "2026-12-16"
     }
+  },
+  {
+    "recordId": "01a21561-e2e3-7a84-971a-0f05e968d482",
+    "applicant": "DIGITALPASSION LTD",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "kontiqo",
+        "O": "DIGITALPASSION LTD",
+        "C": "CY"
+      },
+      "minVersion": "",
+      "infoURL": "https://kontiqo.io",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-26",
+      "conformance": "2026-12-16",
+      "earliestPublicDisclosure": "2026-11-02",
+      "lastModification": "2026-12-16"
+    }
   }
 ]
