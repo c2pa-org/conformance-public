@@ -22706,5 +22706,71 @@
       "earliestPublicDisclosure": "2026-12-10",
       "lastModification": "2026-12-16"
     }
+  },
+  {
+    "recordId": "01a2527a-de83-73dc-b632-b94cd13dcb29",
+    "applicant": "La Casa Sibarita S.L.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Tomaatoma",
+        "O": "La Casa Sibarita S.L.",
+        "C": "ES"
+      },
+      "minVersion": "",
+      "infoURL": "https://tomaatoma.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-07",
+      "conformance": "2026-12-16",
+      "earliestPublicDisclosure": "2026-12-07",
+      "lastModification": "2026-12-16"
+    }
   }
 ]
