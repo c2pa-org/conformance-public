@@ -23079,5 +23079,56 @@
       "earliestPublicDisclosure": "2026-12-14",
       "lastModification": "2026-12-17"
     }
+  },
+  {
+    "recordId": "01a20e5a-d50b-728f-be66-8d646f18beca",
+    "applicant": "Exquillin Digital SRL",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Rawenger",
+        "O": "Exquillin Digital SRL",
+        "C": "BE"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://rawenger.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-24",
+      "conformance": "2026-12-17",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-12-17"
+    }
   }
 ]
