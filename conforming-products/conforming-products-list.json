@@ -22987,5 +22987,54 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-12-16"
     }
+  },
+  {
+    "recordId": "01a241fc-a670-71f2-a266-b08d9ee7a8b7",
+    "applicant": "GovRadar GmbH",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "GovRadar",
+        "O": "GovRadar GmbH",
+        "C": "DE",
+        "OU": ""
+      },
+      "minVersion": "prod-2026-12-02",
+      "infoURL": "https://www.govradar.net/lösung",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "documents": [
+          "application/pdf",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-04",
+      "conformance": "2026-12-16",
+      "earliestPublicDisclosure": "2026-12-04",
+      "lastModification": "2026-12-16"
+    }
   }
 ]
