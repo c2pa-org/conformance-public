@@ -23184,5 +23184,45 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-12-17"
     }
+  },
+  {
+    "recordId": "01a21221-25a1-708e-a58e-843b88b5a4d0",
+    "applicant": "Griffonix Inc.",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "Ariadne Mark Verifier",
+        "O": "Griffonix Inc.",
+        "C": "US"
+      },
+      "minVersion": "0.7.3b2",
+      "infoURL": "https://ariadnemark.xyz/verify/"
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-12-17",
+      "earliestPublicDisclosure": "2026-11-25",
+      "lastModification": "2026-12-17"
+    }
   }
 ]
