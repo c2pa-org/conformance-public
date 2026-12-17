@@ -23130,5 +23130,59 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-12-17"
     }
+  },
+  {
+    "recordId": "01a179f5-ec76-7680-8add-616575d77bdb",
+    "applicant": "SightEffect GmbH",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Visual DNAI",
+        "O": "SightEffect GmbH",
+        "C": "CH",
+        "OU": ""
+      },
+      "minVersion": "",
+      "infoURL": "https://sighteffect.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-26",
+      "conformance": "2026-12-17",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-12-17"
+    }
   }
 ]
