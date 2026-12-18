@@ -23522,5 +23522,53 @@
       "earliestPublicDisclosure": "2026-12-11",
       "lastModification": "2026-12-18"
     }
+  },
+  {
+    "recordId": "01a242f7-6b04-7002-a496-29bd359fa664",
+    "applicant": "Turbo Productions Pty Ltd",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Turbo IQ",
+        "O": "Turbo Productions Pty Ltd",
+        "C": "AU"
+      },
+      "minVersion": "1",
+      "infoURL": "https://iq.turbo.net.au",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-04",
+      "conformance": "2026-12-09",
+      "earliestPublicDisclosure": "2026-12-18",
+      "lastModification": "2026-12-09"
+    }
   }
 ]
