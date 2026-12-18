@@ -23351,5 +23351,65 @@
       "earliestPublicDisclosure": "2026-12-17",
       "lastModification": "2026-12-05"
     }
+  },
+  {
+    "recordId": "01a276b7-6ee4-752f-b42b-4a97004f72c9",
+    "applicant": "Google LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "YouTube Video Processing Services",
+        "O": "Google LLC",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://www.youtube.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime",
+          "video/x-msvideo"
+        ],
+        "audio": [
+          "audio/mp4",
+          "audio/wav",
+          "audio/mpeg",
+          "audio/flac"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-14",
+      "conformance": "2026-12-18",
+      "earliestPublicDisclosure": "2026-12-14",
+      "lastModification": "2026-12-18"
+    }
   }
 ]
