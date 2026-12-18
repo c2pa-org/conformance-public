@@ -23470,5 +23470,57 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-18"
     }
+  },
+  {
+    "recordId": "01a263ad-5393-79e2-847d-e4366c92f504",
+    "applicant": "Truesight Technology Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Evoto Desktop",
+        "O": "Truesight Technology Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://www.evoto.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-11",
+      "conformance": "2026-12-18",
+      "earliestPublicDisclosure": "2026-12-11",
+      "lastModification": "2026-12-18"
+    }
   }
 ]
