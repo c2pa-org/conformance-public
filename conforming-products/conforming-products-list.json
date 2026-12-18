@@ -23224,5 +23224,76 @@
       "earliestPublicDisclosure": "2026-11-25",
       "lastModification": "2026-12-17"
     }
+  },
+  {
+    "recordId": "01a178fe-8b38-7a26-bb2e-c63d67b68613",
+    "applicant": "Radius Motion LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "MCP Canvas",
+        "O": "Radius Motion LLC",
+        "C": "US",
+        "OU": "Movie Camera Pro"
+      },
+      "minVersion": "",
+      "infoURL": "https://moviecamerapro.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-26",
+      "conformance": "2026-12-17",
+      "earliestPublicDisclosure": "2026-10-26",
+      "lastModification": "2026-12-17"
+    }
   }
 ]
