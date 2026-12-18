@@ -11743,7 +11743,7 @@
     "liveVideo": {
       "supported": false
     },
-    "status": "conformant",
+    "status": "revoked_eol",
     "dates": {
       "creation": "2026-08-10",
       "conformance": "2026-09-29",
