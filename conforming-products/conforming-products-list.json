@@ -23295,5 +23295,61 @@
       "earliestPublicDisclosure": "2026-10-26",
       "lastModification": "2026-12-17"
     }
+  },
+  {
+    "recordId": "01a23f57-fd3d-7c09-b5d8-9dd51b52a4f4",
+    "applicant": "Google LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Homespun",
+        "O": "Google LLC",
+        "C": "US"
+      },
+      "minVersion": "",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-04",
+      "conformance": "2026-12-05",
+      "earliestPublicDisclosure": "2026-12-17",
+      "lastModification": "2026-12-05"
+    }
   }
 ]
