@@ -23570,5 +23570,48 @@
       "earliestPublicDisclosure": "2026-12-18",
       "lastModification": "2026-12-09"
     }
+  },
+  {
+    "recordId": "01a21062-aa40-7a59-bf5f-e1e38393f80c",
+    "applicant": "Arcade Software, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Arcade",
+        "O": "Arcade Software, Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://arcade.software/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-12-18",
+      "earliestPublicDisclosure": "2026-11-24",
+      "lastModification": "2026-12-18"
+    }
   }
 ]
