@@ -23411,5 +23411,64 @@
       "earliestPublicDisclosure": "2026-12-14",
       "lastModification": "2026-12-18"
     }
+  },
+  {
+    "recordId": "01a25bbf-2c2f-7002-9433-f929159728ed",
+    "applicant": "both WORKS Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "bothX C2PA Generator",
+        "O": "both WORKS Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "video": [
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/wav"
+        ]
+      }
+    },
+    "externalManifests": {
+      "generation": true
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-09",
+      "conformance": "2026-12-18",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-12-18"
+    }
   }
 ]
