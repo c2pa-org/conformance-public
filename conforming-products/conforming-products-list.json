@@ -23613,5 +23613,160 @@
       "earliestPublicDisclosure": "2026-11-24",
       "lastModification": "2026-12-18"
     }
+  },
+  {
+    "recordId": "01a1afcb-5573-7fa8-9aca-35ceb4cfaec2",
+    "applicant": "Record Sure Limited",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Recordsure",
+        "O": "Record Sure Limited",
+        "C": "GB"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://recordsure.com",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Microsoft_AzureAttestation",
+          "Microsoft_AzureManagedHSMAttestation"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/tiff",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+          "application/vnd.oasis.opendocument.text",
+          "application/vnd.oasis.opendocument.spreadsheet",
+          "application/vnd.oasis.opendocument.presentation",
+          "application/vnd.oasis.opendocument.graphics"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/tiff",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "application/vnd.openxmlformats-officedocument.presentationml.slideshow",
+          "application/vnd.oasis.opendocument.text",
+          "application/vnd.oasis.opendocument.spreadsheet",
+          "application/vnd.oasis.opendocument.presentation",
+          "application/vnd.oasis.opendocument.graphics"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-06",
+      "conformance": "2026-12-18",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-12-18"
+    }
+  },
+  {
+    "recordId": "01a23ec1-fd03-712c-9dae-30871986e1cd",
+    "applicant": "ANDESSTOCK S.A.C.S.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "AndesStock Seal",
+        "O": "ANDESSTOCK S.A.C.S.",
+        "C": "PE"
+      },
+      "minVersion": "0.5.0",
+      "infoURL": "https://andesstock.com/security",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-04",
+      "conformance": "2026-12-18",
+      "earliestPublicDisclosure": "2026-12-03",
+      "lastModification": "2026-12-18"
+    }
   }
 ]
