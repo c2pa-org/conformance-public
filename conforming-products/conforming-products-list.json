@@ -23768,5 +23768,71 @@
       "earliestPublicDisclosure": "2026-12-03",
       "lastModification": "2026-12-18"
     }
+  },
+  {
+    "recordId": "01a19a65-4e1f-76c9-8a18-861c8cf3d575",
+    "applicant": "TikTok Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "TikTok",
+        "O": "TikTok Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Android_KeyAttestation",
+          "Google_PlayIntegrity",
+          "Apple_AppAttest"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-02",
+      "conformance": "2026-12-19",
+      "earliestPublicDisclosure": "2026-11-09",
+      "lastModification": "2026-12-19"
+    }
   }
 ]
