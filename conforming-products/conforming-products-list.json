@@ -23834,5 +23834,59 @@
       "earliestPublicDisclosure": "2026-11-09",
       "lastModification": "2026-12-19"
     }
+  },
+  {
+    "recordId": "01a28171-10ad-729f-9d5f-7336a9b94b80",
+    "applicant": "Hamsa Software LTD",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Oprindo",
+        "O": "Hamsa Software LTD",
+        "C": "GB"
+      },
+      "minVersion": "1.1.0",
+      "infoURL": "https://oprindo.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp",
+          "image/avif"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp",
+          "image/avif"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-17",
+      "conformance": "2026-12-20",
+      "earliestPublicDisclosure": "2026-12-17",
+      "lastModification": "2026-12-20"
+    }
   }
 ]
