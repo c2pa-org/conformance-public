@@ -23888,5 +23888,60 @@
       "earliestPublicDisclosure": "2026-12-17",
       "lastModification": "2026-12-20"
     }
+  },
+  {
+    "recordId": "01a1ad8b-24aa-7f2b-a4f5-0f4335720031",
+    "applicant": "The Campaign Studios Technology Limited",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "The Campaign Studios",
+        "O": "The Campaign Studios Technology Limited",
+        "C": "GB"
+      },
+      "minVersion": "",
+      "infoURL": "https://thecampaignstudios.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-05",
+      "conformance": "2026-12-20",
+      "earliestPublicDisclosure": "2026-11-05",
+      "lastModification": "2026-12-20"
+    }
   }
 ]
