@@ -23943,5 +23943,119 @@
       "earliestPublicDisclosure": "2026-11-05",
       "lastModification": "2026-12-20"
     }
+  },
+  {
+    "recordId": "01a28972-6f75-718e-8617-bac0a1b25d4c",
+    "applicant": "JJ INNOVATIVE RESULTS LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "JJIR Content Credentials L2",
+        "O": "JJ INNOVATIVE RESULTS LLC",
+        "C": "US"
+      },
+      "minVersion": "0.1.0",
+      "infoURL": "https://jjir.org/authenticity",
+      "assurance": {
+        "maxAssuranceLevel": 2,
+        "attestationMethods": [
+          "GoogleCloud_CloudHSMKeyAttestation",
+          "GoogleCloud_ConfidentialVMAttestation"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/x-adobe-dng",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ],
+        "video": [
+          "video/x-msvideo",
+          "video/mp4",
+          "video/quicktime",
+          "video/x-bmff-based"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/epub+zip",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "application/vnd.oasis.opendocument.text",
+          "application/vnd.oasis.opendocument.spreadsheet"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ],
+        "video": [
+          "video/x-msvideo",
+          "video/mp4",
+          "video/quicktime",
+          "video/x-bmff-based"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/epub+zip",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "application/vnd.oasis.opendocument.text",
+          "application/vnd.oasis.opendocument.spreadsheet"
+        ]
+      }
+    },
+    "externalManifests": {
+      "generation": true
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-18",
+      "conformance": "2026-12-20",
+      "earliestPublicDisclosure": "2026-12-18",
+      "lastModification": "2026-12-20"
+    }
   }
 ]
