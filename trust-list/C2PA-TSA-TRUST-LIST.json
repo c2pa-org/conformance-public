@@ -1,10 +1,10 @@
 {
   "LoTE": {
     "ListAndSchemeInformation": {
-      "ListIssueDateTime": "2026-11-25T22:51:08Z",
-      "LoTESequenceNumber": 5,
+      "ListIssueDateTime": "2026-12-21T14:59:49Z",
+      "LoTESequenceNumber": 6,
       "LoTEVersionIdentifier": 1,
-      "NextUpdate": "2027-02-23T22:51:08Z",
+      "NextUpdate": "2027-03-21T14:59:49Z",
       "SchemeInformationURI": [
         {
           "lang": "en",
@@ -266,6 +266,80 @@
               ],
               "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
               "StatusStartingTime": "2026-05-24T15:55:19Z"
+            }
+          }
+        ]
+      },
+      {
+        "TrustedEntityInformation": {
+          "TEAddress": {
+            "TEElectronicAddress": [
+              {
+                "lang": "en",
+                "uriValue": "mailto:sales-us@globalsign.com"
+              }
+            ],
+            "TEPostalAddress": [
+              {
+                "Country": "United States of America",
+                "Locality": "Portsmouth",
+                "PostalCode": "NH 03801",
+                "StateOrProvince": "New Hampshire",
+                "StreetAddress": "Two International Drive, Suite 305",
+                "lang": "en"
+              }
+            ]
+          },
+          "TEInformationURI": [
+            {
+              "lang": "en",
+              "uriValue": "https://www.globalsign.com"
+            }
+          ],
+          "TEName": [
+            {
+              "lang": "en",
+              "value": "GMO GlobalSign Inc."
+            }
+          ]
+        },
+        "TrustedEntityServices": [
+          {
+            "ServiceInformation": {
+              "ServiceDigitalIdentity": {
+                "X509Certificates": [
+                  {
+                    "val": "MIIDRTCCAsugAwIBAgIRAIWH2E7zoKCmxsYnJt2MmaIwCgYIKoZIzj0EAwMwSzELMAkGA1UEBhMCQkUxGTAXBgNVBAoTEEdsb2JhbFNpZ24gbnYtc2ExITAfBgNVBAMTGEdsb2JhbFNpZ24gQzJQQSBSb290IEU0NjAeFw0yNjAzMzEwMzExNDdaFw00MDAzMzEwMDAwMDBaMF4xCzAJBgNVBAYTAkJFMRkwFwYDVQQKExBHbG9iYWxTaWduIG52LXNhMTQwMgYDVQQDEytHbG9iYWxTaWduIEF0bGFzIEU0NiBDMlBBIFRpbWVzdGFtcCBDQSAyMDI2MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEnYRfSqE+1EizcaXqYGvQqpx+Xrmdmw5gEX0akOtMSGO0XHKjnohfcIifc4ZbWejuP4SbP2eCdLMQpQ/mKz2dNS0w1SN5TGCl7I7sD6SiF7s4T2mrPhcMCSlDBen8ycpSo4IBXjCCAVowDgYDVR0PAQH/BAQDAgEGMBMGA1UdJQQMMAoGCCsGAQUFBwMIMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFKtDYimOA5GmY2C8Bs2KQ2aS5685MB8GA1UdIwQYMBaAFEcAYaiNjPej/ICsRq7WiYlk12MOMIGHBggrBgEFBQcBAQR7MHkwNAYIKwYBBQUHMAGGKGh0dHA6Ly9vY3NwLmdsb2JhbHNpZ24uY29tL2dzYzJwYXJvb3RlNDYwQQYIKwYBBQUHMAKGNWh0dHA6Ly9zZWN1cmUuZ2xvYmFsc2lnbi5jb20vY2FjZXJ0L2dzYzJwYXJvb3RlNDYuY3J0MDwGA1UdHwQ1MDMwMaAvoC2GK2h0dHA6Ly9jcmwuZ2xvYmFsc2lnbi5jb20vZ3NjMnBhcm9vdGU0Ni5jcmwwFwYDVR0gBBAwDjAMBgorBgEEAYPoXgEBMAoGCCqGSM49BAMDA2gAMGUCMQDamU6hO5T3LEyeOtJBOMkYhcwFICvIormzYTQ/LvmCBUjIq/O4xvT/3L49v0IXG2ICMD55XJzawj4EJByv4yI0sjqECcixqo6AfyUsTH5sDmEqY+Cx+ZUOSsURhdHuAW+WHg=="
+                  }
+                ]
+              },
+              "ServiceName": [
+                {
+                  "lang": "en",
+                  "value": "GlobalSign Atlas E46 C2PA Timestamp CA 2026"
+                }
+              ],
+              "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
+              "StatusStartingTime": "2026-12-19T17:05:32Z"
+            }
+          },
+          {
+            "ServiceInformation": {
+              "ServiceDigitalIdentity": {
+                "X509Certificates": [
+                  {
+                    "val": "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"
+                  }
+                ]
+              },
+              "ServiceName": [
+                {
+                  "lang": "en",
+                  "value": "GlobalSign Atlas R46 C2PA Timestamp CA 2026"
+                }
+              ],
+              "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
+              "StatusStartingTime": "2026-12-19T17:05:32Z"
             }
           }
         ]

@@ -1,10 +1,10 @@
 {
   "LoTE": {
     "ListAndSchemeInformation": {
-      "ListIssueDateTime": "2026-11-26T00:12:13Z",
-      "LoTESequenceNumber": 8,
+      "ListIssueDateTime": "2026-12-21T14:59:47Z",
+      "LoTESequenceNumber": 9,
       "LoTEVersionIdentifier": 1,
-      "NextUpdate": "2027-02-24T00:12:13Z",
+      "NextUpdate": "2027-03-21T14:59:47Z",
       "SchemeInformationURI": [
         {
           "lang": "en",
@@ -376,6 +376,118 @@
               ],
               "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
               "StatusStartingTime": "2026-05-22T13:49:56Z"
+            }
+          }
+        ]
+      },
+      {
+        "TrustedEntityInformation": {
+          "TEAddress": {
+            "TEElectronicAddress": [
+              {
+                "lang": "en",
+                "uriValue": "mailto:sales-us@globalsign.com"
+              }
+            ],
+            "TEPostalAddress": [
+              {
+                "Country": "United States of America",
+                "Locality": "Portsmouth",
+                "PostalCode": "NH 03801",
+                "StateOrProvince": "New Hampshire",
+                "StreetAddress": "Two International Drive, Suite 305",
+                "lang": "en"
+              }
+            ]
+          },
+          "TEInformationURI": [
+            {
+              "lang": "en",
+              "uriValue": "https://www.globalsign.com"
+            }
+          ],
+          "TEName": [
+            {
+              "lang": "en",
+              "value": "GMO GlobalSign Inc."
+            }
+          ]
+        },
+        "TrustedEntityServices": [
+          {
+            "ServiceInformation": {
+              "ServiceDigitalIdentity": {
+                "X509Certificates": [
+                  {
+                    "val": "MIIDVDCCAtqgAwIBAgIRAIWH2Dy/N0dLRT/oMF7rlmcwCgYIKoZIzj0EAwMwSzELMAkGA1UEBhMCQkUxGTAXBgNVBAoTEEdsb2JhbFNpZ24gbnYtc2ExITAfBgNVBAMTGEdsb2JhbFNpZ24gQzJQQSBSb290IEU0NjAeFw0yNjAzMzEwMzExMzNaFw0zMTAzMzEwMDAwMDBaMFcxCzAJBgNVBAYTAkJFMRkwFwYDVQQKExBHbG9iYWxTaWduIG52LXNhMS0wKwYDVQQDEyRHbG9iYWxTaWduIEF0bGFzIEU0NiBDMlBBIEwxIENBIDIwMjYwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAAQ3M7qf9d6WctYcsyprcY3KN4Ptes2ZGT5ifcfkuQlfzLwWR+BQVGfBb+2qXay7iSYMa7HLR+stw1a9+6B1QUSXEWwsD9LU32pPkkljIKB7wwV/zXTC1U8MR9h+ooImkG2jggF0MIIBcDAOBgNVHQ8BAf8EBAMCAQYwKQYDVR0lBCIwIAYIKwYBBQUHAwQGCisGAQQBg+heAgEGCCsGAQUFBwMkMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFLyileDfv0/omRxkeBNTGV4tYyECMB8GA1UdIwQYMBaAFEcAYaiNjPej/ICsRq7WiYlk12MOMIGHBggrBgEFBQcBAQR7MHkwNAYIKwYBBQUHMAGGKGh0dHA6Ly9vY3NwLmdsb2JhbHNpZ24uY29tL2dzYzJwYXJvb3RlNDYwQQYIKwYBBQUHMAKGNWh0dHA6Ly9zZWN1cmUuZ2xvYmFsc2lnbi5jb20vY2FjZXJ0L2dzYzJwYXJvb3RlNDYuY3J0MDwGA1UdHwQ1MDMwMaAvoC2GK2h0dHA6Ly9jcmwuZ2xvYmFsc2lnbi5jb20vZ3NjMnBhcm9vdGU0Ni5jcmwwFwYDVR0gBBAwDjAMBgorBgEEAYPoXgEBMAoGCCqGSM49BAMDA2gAMGUCMF7+NO41IlD6DI6atKZ4009pE+cK2kjO8DuVGEm5y/AXhs7znEh2Y5hWTlNw0EMRSAIxANyO8/APItAgMwaPE7aQPxRjI8MXYDLgn0IJuqDSj5cJvCs94wRicl60eKS/F/IqOg=="
+                  }
+                ]
+              },
+              "ServiceName": [
+                {
+                  "lang": "en",
+                  "value": "GlobalSign Atlas E46 C2PA L1 CA 2026"
+                }
+              ],
+              "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
+              "StatusStartingTime": "2026-12-19T17:05:32Z"
+            }
+          },
+          {
+            "ServiceInformation": {
+              "ServiceDigitalIdentity": {
+                "X509Certificates": [
+                  {
+                    "val": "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"
+                  }
+                ]
+              },
+              "ServiceName": [
+                {
+                  "lang": "en",
+                  "value": "GlobalSign Atlas R46 C2PA L1 CA 2026"
+                }
+              ],
+              "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
+              "StatusStartingTime": "2026-12-19T17:05:32Z"
+            }
+          },
+          {
+            "ServiceInformation": {
+              "ServiceDigitalIdentity": {
+                "X509Certificates": [
+                  {
+                    "val": "MIICNzCCAb6gAwIBAgIRAIWH2AEYajMYVHT2glS/pI8wCgYIKoZIzj0EAwMwSzELMAkGA1UEBhMCQkUxGTAXBgNVBAoTEEdsb2JhbFNpZ24gbnYtc2ExITAfBgNVBAMTGEdsb2JhbFNpZ24gQzJQQSBSb290IEU0NjAeFw0yNjAzMzEwMzEwNDZaFw00NjAzMzEwMDAwMDBaMEsxCzAJBgNVBAYTAkJFMRkwFwYDVQQKExBHbG9iYWxTaWduIG52LXNhMSEwHwYDVQQDExhHbG9iYWxTaWduIEMyUEEgUm9vdCBFNDYwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAAQVy9HB/d/CTuc+aSnr6oiVtKtbkGkKyaZpBAItZbqm8671fLRxbM5AbAaG9QjRxtB1yIpmDF7dsbWdmjWc6BrIzSpWxFR/k7c2ETGlZRy7TXUChORJNBRMrh6ZtTUrs72jZjBkMA4GA1UdDwEB/wQEAwIBBjASBgNVHRMBAf8ECDAGAQH/AgECMB0GA1UdDgQWBBRHAGGojYz3o/yArEau1omJZNdjDjAfBgNVHSMEGDAWgBRHAGGojYz3o/yArEau1omJZNdjDjAKBggqhkjOPQQDAwNnADBkAjA3EjA+hClDGbQuNkYty3YlBNScjL1FfcS7B9JrRtHjBnIivCT98Sm82pzltaLhsfsCMFybQZwkCqpB6YKObekNQ/9T8hYIiLMo51JqgRbCjVqrjpyo8lvrsq+YuCT5KCP/tA=="
+                  }
+                ]
+              },
+              "ServiceName": [
+                {
+                  "lang": "en",
+                  "value": "GlobalSign C2PA Root E46"
+                }
+              ],
+              "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
+              "StatusStartingTime": "2026-12-19T17:05:32Z"
+            }
+          },
+          {
+            "ServiceInformation": {
+              "ServiceDigitalIdentity": {
+                "X509Certificates": [
+                  {
+                    "val": "MIIFhzCCA2+gAwIBAgIRAIWH1xGC8elJpMV/otae82YwDQYJKoZIhvcNAQEMBQAwSzELMAkGA1UEBhMCQkUxGTAXBgNVBAoTEEdsb2JhbFNpZ24gbnYtc2ExITAfBgNVBAMTGEdsb2JhbFNpZ24gQzJQQSBSb290IFI0NjAeFw0yNjAzMzEwMzA3MzZaFw00NjAzMzEwMDAwMDBaMEsxCzAJBgNVBAYTAkJFMRkwFwYDVQQKExBHbG9iYWxTaWduIG52LXNhMSEwHwYDVQQDExhHbG9iYWxTaWduIEMyUEEgUm9vdCBSNDYwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQDFV/gvnu/BcW0fwNdNRTO4UIEv/YkPxSh15X1vIwbMfp39/xcCRTwvHUXqsJcv9de4Lldak7s2mfISDaXTUQjINmSUA51Kp+Iaxmcnde0zJIKDll8ekeYPX9RB4R8JCF7aTYNilwsBEkz5fA6RIOOVnSHOAKyCiuXE2WK2wMr1tRrgerT8Upleb+QIRv5qAMIHmSihqdpoPOORRUX28+gXgq5TAiQoBKbEfIa8nelBdjgFBN61E1QdaTBE/Bgb4o5keups6zne3nZ9YTsz4MMA1n8LtTOIczqSMc5bCJReKFNRlIThzrcAHLBOh5/y06/HnJKISzEP2xFzH9+LCe84mptqCMn/hBzPqqiVbKBzCxuHc3k0WcUncl+FHka26cbuI5uKBGSySQY6CWmeEIWTM/RyfQHzl1QYMd9YDBfpEhl+i+ui19CxbiWETq2zUClea3dYM4KpnrEbSgoeZmYNHMzkaflvN5H4karlJFbWZ14Vz++Si7dCTMiBGwY7jfw7BUz2HBQNK7hXmSzTLT+LkTQtrAb+Hi/667mHCi1fCMPPpDTqRukDAB5piVq330RTq4GX9OEF2+A6a24CFGMCUf88MpWz+mzUUrrPpVAMgz3Iaoz4AeF0+AgkZ3amIYo8tXyb/Vmup1uAax6diU57c6yJ8lgs4ptRVPofW/G4fwIDAQABo2YwZDAOBgNVHQ8BAf8EBAMCAQYwEgYDVR0TAQH/BAgwBgEB/wIBAjAdBgNVHQ4EFgQUZVPjVaYlZjZQuVxznukQiUJhQS0wHwYDVR0jBBgwFoAUZVPjVaYlZjZQuVxznukQiUJhQS0wDQYJKoZIhvcNAQEMBQADggIBAIT5LAZeMDYKBm28n0eY6pqcQXUcloQrN3wmI+QR9yibEACh6Us/9Z8VVw0RDO97b7kstUXReARzhCdBHh/xX9SK+4M/C6/hmSEq100CnbibNAlQlCJFZx47bUcAjqvVwq2EVx9Y5WTm3RIIAEGWZ/4ae7Zpzf/63j61D+XNcwI982FXOTB2FFzaMGDbezWQ1mBzx8QopLpfg5o5ATIVcfNFJ3o9JB3cyE6WOD9lTsWtsZkA039PyuwVzr+8tog/jFyx9JrsTNLgCOwnHRWR2IlmSTaTQtXC5+7+y6gWXIvLVPKdYmY3H5RwA/PXOVktP7UaBayU+p/xbpJIjEiPQoxJVKHXnUbDrxbFNlNkyZOtKbdWmiaMkEqOAmIqU1j7zUMjIjKj7MeVI7WCNsFQmbEh1pmmlL1VAtzIU8hw9tQdOjLWFY4l6+9jCdP0fOsGVbw1D0lQqs7eEoDjqFBe6CadpTC1d8eo/L63Dyx+15YwZdYCjliI98dl5XlNcQA71hUJYB3Gr4ZRq0utVMpaReEaVEc8dr8JSyC0VSO5dfGoQygQNiS9Q8RW2S1f5xrXJ1NMMKo3I4eR1MOxO0FXaWVwkAd2ZtA7rYZakCVMZm9HIdJfBg+PwqdAMg2LJY3qzvxLaaacjPh6UWxr80YZmkaT5qlXnh3qYoFel4YhPBFh"
+                  }
+                ]
+              },
+              "ServiceName": [
+                {
+                  "lang": "en",
+                  "value": "GlobalSign C2PA Root R46"
+                }
+              ],
+              "ServiceStatus": "http://c2pa.org/conformance/trust-list/trusted",
+              "StatusStartingTime": "2026-12-19T17:05:32Z"
             }
           }
         ]
