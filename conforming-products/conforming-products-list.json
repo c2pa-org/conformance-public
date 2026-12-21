@@ -24106,5 +24106,52 @@
       "earliestPublicDisclosure": "2026-12-17",
       "lastModification": "2026-12-21"
     }
+  },
+  {
+    "recordId": "01a26083-c8cb-78b5-9f55-6b72f64f396e",
+    "applicant": "time2prove S.L",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "TIME2PROVE iOS",
+        "O": "time2prove S.L",
+        "C": "ES"
+      },
+      "minVersion": "1.2.0",
+      "infoURL": "https://www.time2prove.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-10",
+      "conformance": "2026-12-21",
+      "earliestPublicDisclosure": "2026-12-10",
+      "lastModification": "2026-12-21"
+    }
   }
 ]
