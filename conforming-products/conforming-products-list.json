@@ -24057,5 +24057,54 @@
       "earliestPublicDisclosure": "2026-12-18",
       "lastModification": "2026-12-20"
     }
+  },
+  {
+    "recordId": "01a283a3-5d69-70c6-8c96-850e77bf115e",
+    "applicant": "FM EDITIONS",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Collectif DR Photo Library",
+        "O": "FM EDITIONS",
+        "C": "FR",
+        "OU": "Collectif DR"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://collectif-dr.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-17",
+      "conformance": "2026-12-21",
+      "earliestPublicDisclosure": "2026-12-17",
+      "lastModification": "2026-12-21"
+    }
   }
 ]

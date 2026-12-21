@@ -2818,3 +2818,7 @@ Action: Synced updated trust lists from conformance-submissions repository:
   - trust-list/C2PA-TSA-TRUST-LIST.json
   - trust-list/C2PA-TSA-TRUST-LIST.pem
 --------------------------------------------------
+Log Entry: Mon Dec 21 15:37:28 UTC 2026
+Triggering Commit SHA: bc43178a8f2e5511afc62c21c567d0ff67593c5c
+Action: Synced conforming-products/conforming-products-list.json from the conformance-submissions repository.
+--------------------------------------------------
