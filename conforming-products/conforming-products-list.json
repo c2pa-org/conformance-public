@@ -24215,5 +24215,62 @@
       "earliestPublicDisclosure": "2026-12-15",
       "lastModification": "2026-12-21"
     }
+  },
+  {
+    "recordId": "01a23897-c1c7-7467-b9ed-09f64a9bca2d",
+    "applicant": "Dubformer, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Dubformer",
+        "O": "Dubformer, Inc.",
+        "C": "NL"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://dubformer.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/wav"
+        ]
+      },
+      "validate": {
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/wav"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-02",
+      "conformance": "2026-12-21",
+      "earliestPublicDisclosure": "2026-12-02",
+      "lastModification": "2026-12-21"
+    }
   }
 ]
