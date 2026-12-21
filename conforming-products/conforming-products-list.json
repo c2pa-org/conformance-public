@@ -24153,5 +24153,67 @@
       "earliestPublicDisclosure": "2026-12-10",
       "lastModification": "2026-12-21"
     }
+  },
+  {
+    "recordId": "01a27a90-a9e7-7506-9a9b-5d343d39ce3b",
+    "applicant": "Escapement LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Horoptic",
+        "O": "Escapement LLC",
+        "C": "US"
+      },
+      "minVersion": "0.9.17",
+      "infoURL": "https://horoptic.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png"
+        ],
+        "audio": [
+          "audio/mp4",
+          "audio/wav"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-15",
+      "conformance": "2026-12-21",
+      "earliestPublicDisclosure": "2026-12-15",
+      "lastModification": "2026-12-21"
+    }
   }
 ]
