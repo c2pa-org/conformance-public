@@ -4005,7 +4005,8 @@
         "OU": "",
         "C": "MX"
       },
-      "minVersion": "1.0.0"
+      "minVersion": "1.0.0",
+      "infoURL": "https://c2pa.0xsamuraios.com"
     },
     "specVersion": [
       "2.2"
@@ -4049,6 +4050,7 @@
         "C": "MX"
       },
       "minVersion": "1.0.0",
+      "infoURL": "https://c2pa.0xsamuraios.com",
       "assurance": {
         "maxAssuranceLevel": 1
       }
