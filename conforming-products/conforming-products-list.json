@@ -24274,5 +24274,53 @@
       "earliestPublicDisclosure": "2026-12-02",
       "lastModification": "2026-12-21"
     }
+  },
+  {
+    "recordId": "01a264ea-529f-7935-b910-8860e64d9c51",
+    "applicant": "By FX GmbH",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Lumethic",
+        "O": "By FX GmbH",
+        "C": "DE"
+      },
+      "minVersion": "1.1.0",
+      "infoURL": "https://www.lumethic.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-11",
+      "conformance": "2026-12-21",
+      "earliestPublicDisclosure": "2026-12-11",
+      "lastModification": "2026-12-21"
+    }
   }
 ]
