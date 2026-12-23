@@ -24595,5 +24595,79 @@
       "earliestPublicDisclosure": "2026-12-11",
       "lastModification": "2026-12-23"
     }
+  },
+  {
+    "recordId": "01a29b13-1553-7160-bb7a-76525a7ed50c",
+    "applicant": "SamuRAI OS",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "SamuRAI",
+        "O": "SamuRAI OS",
+        "C": "MX"
+      },
+      "minVersion": "",
+      "infoURL": "https://c2pa.0xsamuraios.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-22",
+      "conformance": "2026-12-23",
+      "earliestPublicDisclosure": "2026-12-21",
+      "lastModification": "2026-12-23"
+    }
   }
 ]
