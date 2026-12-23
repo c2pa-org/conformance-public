@@ -24424,5 +24424,57 @@
       "earliestPublicDisclosure": "2026-12-09",
       "lastModification": "2026-12-23"
     }
+  },
+  {
+    "recordId": "01a29abe-744f-77f3-b0c0-706770cef6f4",
+    "applicant": "Vimmerse, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Vimmerse",
+        "O": "Vimmerse, Inc.",
+        "C": "US"
+      },
+      "minVersion": "2.0.0",
+      "infoURL": "https://www.vimmerse.net",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-21",
+      "conformance": "2026-12-23",
+      "earliestPublicDisclosure": "2026-12-22",
+      "lastModification": "2026-12-23"
+    }
   }
 ]
