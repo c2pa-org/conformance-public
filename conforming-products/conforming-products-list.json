@@ -24476,5 +24476,76 @@
       "earliestPublicDisclosure": "2026-12-22",
       "lastModification": "2026-12-23"
     }
+  },
+  {
+    "recordId": "01a1d623-23ad-774b-9a97-a833a78a3805",
+    "applicant": "WNWY LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "What's New Art Shield",
+        "O": "WNWY LLC",
+        "C": "US"
+      },
+      "minVersion": "1.0.0+eval.20261113",
+      "infoURL": "https://whatsnewwith.you/art-shield",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp",
+          "image/heic"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-13",
+      "conformance": "2026-12-23",
+      "earliestPublicDisclosure": "2026-11-13",
+      "lastModification": "2026-12-23"
+    }
   }
 ]
