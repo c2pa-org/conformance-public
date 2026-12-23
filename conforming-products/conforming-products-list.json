@@ -24669,5 +24669,106 @@
       "earliestPublicDisclosure": "2026-12-21",
       "lastModification": "2026-12-23"
     }
+  },
+  {
+    "recordId": "01a211de-7196-71c7-9d33-e2414a857448",
+    "applicant": "Edilia Tech S.L.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Edilia Verificador IA",
+        "O": "Edilia Tech S.L.",
+        "C": "ES"
+      },
+      "minVersion": "1",
+      "infoURL": "https://verificador.edilia.tech",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/jxl",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime",
+          "video/x-msvideo"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/jxl",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime",
+          "video/x-msvideo"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-12-23",
+      "earliestPublicDisclosure": "2026-11-25",
+      "lastModification": "2026-12-23"
+    }
   }
 ]
