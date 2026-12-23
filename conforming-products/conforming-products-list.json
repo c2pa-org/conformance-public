@@ -24547,5 +24547,53 @@
       "earliestPublicDisclosure": "2026-11-13",
       "lastModification": "2026-12-23"
     }
+  },
+  {
+    "recordId": "01a26160-1fdb-7552-87e8-18f4d75f376f",
+    "applicant": "XML",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Folnexo",
+        "O": "XML",
+        "C": "KR"
+      },
+      "minVersion": "0.6.0-beta",
+      "infoURL": "https://folnexo.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-10",
+      "conformance": "2026-12-23",
+      "earliestPublicDisclosure": "2026-12-11",
+      "lastModification": "2026-12-23"
+    }
   }
 ]
