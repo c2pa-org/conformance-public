@@ -24370,5 +24370,59 @@
       "earliestPublicDisclosure": "2026-11-01",
       "lastModification": "2026-12-22"
     }
+  },
+  {
+    "recordId": "01a25b56-06cf-7b42-ad74-73d627ab1e2c",
+    "applicant": "imageRelease Ltd",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "imageRelease",
+        "O": "imageRelease Ltd",
+        "C": "GB"
+      },
+      "minVersion": "3.1.0",
+      "infoURL": "https://imagerelease.uk",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-09",
+      "conformance": "2026-12-23",
+      "earliestPublicDisclosure": "2026-12-09",
+      "lastModification": "2026-12-23"
+    }
   }
 ]
