@@ -1011,36 +1011,51 @@
                           }
                         },
                         {
-                          "contains": {
-                            "properties": {
-                              "extnID": {
-                                "properties": {
-                                  "oid": {
-                                    "const": "2.5.29.35"
+                          "if": {
+                            "contains": {
+                              "properties": {
+                                "extnID": {
+                                  "properties": {
+                                    "oid": {
+                                      "const": "2.5.29.35"
+                                    }
                                   }
                                 }
-                              },
-                              "critical": {
-                                "const": false
-                              },
-                              "extnValue": {
-                                "type": "object",
-                                "properties": {
-                                  "keyIdentifier_hex": {
-                                    "type": "string",
-                                    "pattern": "^([0-9a-fA-F]{2})*$"
+                              }
+                            }
+                          },
+                          "then": {
+                            "contains": {
+                              "properties": {
+                                "extnID": {
+                                  "properties": {
+                                    "oid": {
+                                      "const": "2.5.29.35"
+                                    }
                                   }
                                 },
-                                "required": [
-                                  "keyIdentifier_hex"
-                                ]
-                              }
-                            },
-                            "required": [
-                              "extnID",
-                              "critical",
-                              "extnValue"
-                            ]
+                                "critical": {
+                                  "const": false
+                                },
+                                "extnValue": {
+                                  "type": "object",
+                                  "properties": {
+                                    "keyIdentifier_hex": {
+                                      "type": "string",
+                                      "pattern": "^([0-9a-fA-F]{2})*$"
+                                    }
+                                  },
+                                  "required": [
+                                    "keyIdentifier_hex"
+                                  ]
+                                }
+                              },
+                              "required": [
+                                "extnID",
+                                "critical",
+                                "extnValue"
+                              ]
+                            }
                           }
                         },
                         {
