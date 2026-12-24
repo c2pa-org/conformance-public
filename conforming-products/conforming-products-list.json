@@ -24886,5 +24886,55 @@
       "earliestPublicDisclosure": "2026-12-09",
       "lastModification": "2026-12-24"
     }
+  },
+  {
+    "recordId": "01a29e2e-5d80-76c2-9dfa-20093b5755b6",
+    "applicant": "Hub Labs LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Picsmith",
+        "O": "Hub Labs LLC",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://picsmith.app",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-22",
+      "conformance": "2026-12-24",
+      "earliestPublicDisclosure": "2026-12-22",
+      "lastModification": "2026-12-24"
+    }
   }
 ]
