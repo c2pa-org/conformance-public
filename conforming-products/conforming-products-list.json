@@ -24992,5 +24992,53 @@
       "earliestPublicDisclosure": "2026-12-21",
       "lastModification": "2026-12-24"
     }
+  },
+  {
+    "recordId": "01a2a469-1203-7ec9-b32f-603e4e221418",
+    "applicant": "FungusGurus LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "FotoFlood",
+        "O": "FungusGurus LLC",
+        "C": "US"
+      },
+      "minVersion": "1.1.0",
+      "infoURL": "https://www.fotoflood.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-23",
+      "conformance": "2026-12-26",
+      "earliestPublicDisclosure": "2026-12-24",
+      "lastModification": "2026-12-26"
+    }
   }
 ]
