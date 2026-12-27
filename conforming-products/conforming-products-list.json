@@ -25127,5 +25127,73 @@
       "earliestPublicDisclosure": "2026-12-27",
       "lastModification": "2026-12-18"
     }
+  },
+  {
+    "recordId": "01a2a6b9-98cc-7f78-8ca5-75e30a3f5815",
+    "applicant": "Tini Things Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "FairFate Watermark",
+        "O": "Tini Things Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://watermark.fairfate.com/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/gif",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/png",
+          "image/gif",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-24",
+      "conformance": "2026-12-27",
+      "earliestPublicDisclosure": "2026-12-23",
+      "lastModification": "2026-12-27"
+    }
   }
 ]
