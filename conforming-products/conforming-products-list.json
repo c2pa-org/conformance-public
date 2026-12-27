@@ -25040,5 +25040,92 @@
       "earliestPublicDisclosure": "2026-12-24",
       "lastModification": "2026-12-26"
     }
+  },
+  {
+    "recordId": "01a285e0-c515-71ca-928e-fc57f211f67c",
+    "applicant": "Fieldnotes dot Dev Opc",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Lens Proof Desktop",
+        "O": "Fieldnotes dot Dev Opc",
+        "C": "PH"
+      },
+      "minVersion": "0.0.3",
+      "infoURL": "https://desktop.lensproof.app",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Apple_AppAttest"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-17",
+      "conformance": "2026-12-18",
+      "earliestPublicDisclosure": "2026-12-27",
+      "lastModification": "2026-12-18"
+    }
   }
 ]
