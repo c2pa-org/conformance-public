@@ -25299,5 +25299,54 @@
       "earliestPublicDisclosure": "2026-11-15",
       "lastModification": "2026-12-27"
     }
+  },
+  {
+    "recordId": "01a2a5e0-7a84-76ca-aeae-b34bb480f285",
+    "applicant": "OneTime Verify, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "OneTime",
+        "O": "OneTime Verify, Inc.",
+        "C": "US"
+      },
+      "minVersion": "1.4.80",
+      "infoURL": "https://onetime-verify.io",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Android_KeyAttestation",
+          "Apple_AppAttest",
+          "GoogleCloud_CloudHSMKeyAttestation"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-24",
+      "conformance": "2026-12-27",
+      "earliestPublicDisclosure": "2026-12-23",
+      "lastModification": "2026-12-27"
+    }
   }
 ]
