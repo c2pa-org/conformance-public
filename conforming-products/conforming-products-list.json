@@ -25253,5 +25253,51 @@
       "earliestPublicDisclosure": "2026-11-22",
       "lastModification": "2026-12-27"
     }
+  },
+  {
+    "recordId": "01a1c48d-21b8-7070-be98-df9c06ef13b9",
+    "applicant": "Clear Audio BV",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "AIDR Studio",
+        "O": "Clear Audio BV",
+        "C": "NL"
+      },
+      "minVersion": "1.28.0",
+      "infoURL": "https://aidr.studio",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "audio": [
+          "audio/wav"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-10",
+      "conformance": "2026-12-27",
+      "earliestPublicDisclosure": "2026-11-15",
+      "lastModification": "2026-12-27"
+    }
   }
 ]
