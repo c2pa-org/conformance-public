@@ -25195,5 +25195,63 @@
       "earliestPublicDisclosure": "2026-12-23",
       "lastModification": "2026-12-27"
     }
+  },
+  {
+    "recordId": "01a214ba-24c4-7be9-93bb-aaca47927b2c",
+    "applicant": "Shenzhen Xuanzhou Nuoshu Technology Co., Ltd.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Nodelhx Content Credentials Signer - BACKEND",
+        "O": "Shenzhen Xuanzhou Nuoshu Technology Co., Ltd.",
+        "C": "CN"
+      },
+      "minVersion": "5.0.4",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/png"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-25",
+      "conformance": "2026-12-27",
+      "earliestPublicDisclosure": "2026-11-22",
+      "lastModification": "2026-12-27"
+    }
   }
 ]
