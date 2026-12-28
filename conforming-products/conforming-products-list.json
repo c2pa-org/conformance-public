@@ -25348,5 +25348,69 @@
       "earliestPublicDisclosure": "2026-12-23",
       "lastModification": "2026-12-27"
     }
+  },
+  {
+    "recordId": "01a21d33-d745-7ea6-a35d-f0d40d14e164",
+    "applicant": "Comapps LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Comapps AI Content Marking",
+        "O": "Comapps LLC",
+        "C": "US"
+      },
+      "minVersion": "1.0.0",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-27",
+      "conformance": "2026-12-28",
+      "earliestPublicDisclosure": "2026-11-27",
+      "lastModification": "2026-12-28"
+    }
   }
 ]
