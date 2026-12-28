@@ -25412,5 +25412,55 @@
       "earliestPublicDisclosure": "2026-11-27",
       "lastModification": "2026-12-28"
     }
+  },
+  {
+    "recordId": "01a257a4-144e-708b-b3f1-3f1b9cc7866e",
+    "applicant": "Kitchn Venture GmbH",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Kitchn.io",
+        "O": "Kitchn Venture GmbH",
+        "C": "DE"
+      },
+      "minVersion": "",
+      "infoURL": "https://kitchn.io",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-08",
+      "conformance": "2026-12-28",
+      "earliestPublicDisclosure": "2026-12-08",
+      "lastModification": "2026-12-28"
+    }
   }
 ]
