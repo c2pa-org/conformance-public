@@ -25581,5 +25581,57 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-12-29"
     }
+  },
+  {
+    "recordId": "01a2576d-d653-7432-b5d1-db659427ee9e",
+    "applicant": "CraterView Vision Technologies Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "CraterView.ai",
+        "O": "CraterView Vision Technologies Inc.",
+        "C": "CA"
+      },
+      "minVersion": "0.5.0",
+      "infoURL": "https://craterview.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-08",
+      "conformance": "2026-12-29",
+      "earliestPublicDisclosure": "2026-12-08",
+      "lastModification": "2026-12-29"
+    }
   }
 ]
