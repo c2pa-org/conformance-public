@@ -25889,5 +25889,71 @@
       "earliestPublicDisclosure": "2026-11-19",
       "lastModification": "2026-12-30"
     }
+  },
+  {
+    "recordId": "01a23324-cd2c-78cd-a367-18116dcfa92b",
+    "applicant": "Deepify Ltd",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Deepify AI Watermarking",
+        "O": "Deepify Ltd",
+        "C": "GB"
+      },
+      "minVersion": "0.1.0",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/png",
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/png",
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-01",
+      "conformance": "2026-12-30",
+      "earliestPublicDisclosure": "2026-11-29",
+      "lastModification": "2026-12-30"
+    }
   }
 ]
