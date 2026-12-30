@@ -25812,5 +25812,82 @@
       "earliestPublicDisclosure": "2026-12-28",
       "lastModification": "2026-12-30"
     }
+  },
+  {
+    "recordId": "01a1f5bb-e14b-72bb-afc3-6874e53d99b8",
+    "applicant": "Layer AI, Inc.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "layer.ai",
+        "O": "Layer AI, Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://layer.ai",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/gif",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "audio": [
+          "audio/flac",
+          "audio/mpeg",
+          "audio/wav",
+          "audio/mp4"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-19",
+      "conformance": "2026-12-30",
+      "earliestPublicDisclosure": "2026-11-19",
+      "lastModification": "2026-12-30"
+    }
   }
 ]
