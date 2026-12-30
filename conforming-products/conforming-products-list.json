@@ -25766,5 +25766,51 @@
       "earliestPublicDisclosure": "2026-11-16",
       "lastModification": "2026-12-29"
     }
+  },
+  {
+    "recordId": "01a2be2c-9956-73da-970b-4aa13c04a4b5",
+    "applicant": "MelcherSystem LLC",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "Melcher System C2PA Translator",
+        "O": "MelcherSystem LLC",
+        "C": "US"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://melchersystem.com/authenticity-content-provenance/c2pa-content-credentials-translator/"
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg",
+          "audio/wav"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-28",
+      "conformance": "2026-12-30",
+      "earliestPublicDisclosure": "2026-12-28",
+      "lastModification": "2026-12-30"
+    }
   }
 ]
