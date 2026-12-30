@@ -25696,5 +25696,75 @@
       "earliestPublicDisclosure": "2026-11-18",
       "lastModification": "2026-12-29"
     }
+  },
+  {
+    "recordId": "01a1c5bd-0f8d-795b-9e25-ed8b5e001e67",
+    "applicant": "Venzeo, s.r.o.",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Venzeo",
+        "O": "Venzeo, s.r.o.",
+        "C": "SK"
+      },
+      "minVersion": "386",
+      "infoURL": "https://www.venzeo.com",
+      "assurance": {
+        "maxAssuranceLevel": 1,
+        "attestationMethods": [
+          "Android_KeyAttestation",
+          "Google_PlayIntegrity",
+          "Apple_AppAttest"
+        ]
+      },
+      "disallowedSignals": {
+        "inception": [
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/jxl",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-10",
+      "conformance": "2026-12-29",
+      "earliestPublicDisclosure": "2026-11-16",
+      "lastModification": "2026-12-29"
+    }
   }
 ]
