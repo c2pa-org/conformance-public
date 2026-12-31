@@ -26057,5 +26057,78 @@
       "earliestPublicDisclosure": "2026-12-21",
       "lastModification": "2026-12-31"
     }
+  },
+  {
+    "recordId": "01a21d62-94ce-722b-8a06-9fdb47ccc265",
+    "applicant": "Digitum Consulting",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "DIGITUM Medias",
+        "O": "Digitum Consulting",
+        "C": "CA"
+      },
+      "minVersion": "0.1.0",
+      "infoURL": "https://www.digitumconsulting.com/en/products/digitum-medias/",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "documents": [
+          "application/pdf"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-27",
+      "conformance": "2026-12-31",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-12-31"
+    }
   }
 ]
