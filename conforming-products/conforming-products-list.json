@@ -25955,5 +25955,52 @@
       "earliestPublicDisclosure": "2026-11-29",
       "lastModification": "2026-12-30"
     }
+  },
+  {
+    "recordId": "01a1ed77-bd2c-7318-a81d-432781726671",
+    "applicant": "Modelia, Inc.",
+    "product": {
+      "productType": "validatorProduct",
+      "DN": {
+        "CN": "Modelia Verify",
+        "O": "Modelia, Inc.",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://modelia.ai/verify"
+    },
+    "specVersion": [
+      "2.2"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": true,
+    "containers": {
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/svg+xml",
+          "image/tiff",
+          "image/webp",
+          "image/heic",
+          "image/heif",
+          "image/avif"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-18",
+      "conformance": "2026-12-31",
+      "earliestPublicDisclosure": "2026-11-18",
+      "lastModification": "2026-12-31"
+    }
   }
 ]
