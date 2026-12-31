@@ -26002,5 +26002,60 @@
       "earliestPublicDisclosure": "2026-11-18",
       "lastModification": "2026-12-31"
     }
+  },
+  {
+    "recordId": "01a299ba-9a17-7fd4-80ea-f8166431a32a",
+    "applicant": "Whole Earth Labs LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "RealReel Web",
+        "O": "Whole Earth Labs LLC",
+        "C": "US"
+      },
+      "minVersion": "0.1.0",
+      "infoURL": "https://realreel.xyz",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-21",
+      "conformance": "2026-12-31",
+      "earliestPublicDisclosure": "2026-12-21",
+      "lastModification": "2026-12-31"
+    }
   }
 ]
