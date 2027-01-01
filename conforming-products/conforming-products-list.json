@@ -26235,5 +26235,76 @@
       "earliestPublicDisclosure": "2027-01-01",
       "lastModification": "2026-12-09"
     }
+  },
+  {
+    "recordId": "01a1b193-88d3-70d2-80bd-b9a7981078b7",
+    "applicant": "VERIQX AI SL",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "VeriqX",
+        "O": "VERIQX AI SL",
+        "C": "ES"
+      },
+      "minVersion": "2.0.0",
+      "infoURL": "https://www.veriqx.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/tiff",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ],
+        "audio": [
+          "audio/mpeg"
+        ]
+      }
+    },
+    "liveVideo": {
+      "supported": false
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-11-06",
+      "conformance": "2026-12-07",
+      "earliestPublicDisclosure": "2026-12-01",
+      "lastModification": "2026-12-07"
+    }
   }
 ]
