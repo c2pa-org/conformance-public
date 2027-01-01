@@ -26176,5 +26176,64 @@
       "earliestPublicDisclosure": "2027-01-01",
       "lastModification": "2026-12-12"
     }
+  },
+  {
+    "recordId": "01a1613f-01b7-7cdd-9513-69e7823204f5",
+    "applicant": "Agency for Science, Technology and Research",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Provo Signer",
+        "O": "Agency for Science, Technology and Research",
+        "C": "SG",
+        "OU": "Centre for Advanced Technologies in Online Safety (CATOS)"
+      },
+      "minVersion": "1.0.0",
+      "infoURL": "https://provo-demonstrator-1.catos.sg",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched",
+          "nonGenAIDigitalCreation"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      },
+      "validate": {
+        "image": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ],
+        "video": [
+          "video/mp4"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-10-22",
+      "conformance": "2026-12-09",
+      "earliestPublicDisclosure": "2027-01-01",
+      "lastModification": "2026-12-09"
+    }
   }
 ]
