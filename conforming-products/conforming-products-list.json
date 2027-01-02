@@ -26306,5 +26306,54 @@
       "earliestPublicDisclosure": "2026-12-01",
       "lastModification": "2026-12-07"
     }
+  },
+  {
+    "recordId": "01a2c3e9-65ff-7b19-90d3-541aaf712944",
+    "applicant": "Super 6 LLC",
+    "product": {
+      "productType": "generatorProduct",
+      "DN": {
+        "CN": "Cinebody",
+        "O": "Super 6 LLC",
+        "C": "US"
+      },
+      "minVersion": "",
+      "infoURL": "https://cinebody.com",
+      "assurance": {
+        "maxAssuranceLevel": 1
+      },
+      "disallowedSignals": {
+        "inception": [
+          "capturedMedia",
+          "capturedMediaStitched"
+        ]
+      }
+    },
+    "specVersion": [
+      "2.4"
+    ],
+    "conformanceProgramVersion": "0.2",
+    "supportsCompressedManifests": false,
+    "containers": {
+      "generate": {
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      },
+      "validate": {
+        "video": [
+          "video/mp4",
+          "video/quicktime"
+        ]
+      }
+    },
+    "status": "conformant",
+    "dates": {
+      "creation": "2026-12-29",
+      "conformance": "2027-01-01",
+      "earliestPublicDisclosure": "2026-12-29",
+      "lastModification": "2027-01-01"
+    }
   }
 ]
